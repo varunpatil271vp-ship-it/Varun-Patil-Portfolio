@@ -8,12 +8,13 @@ import { batteryResultLabels, siteContact } from '@/data/site';
 
 const highlights = [
   'Research Assistant, CSULB (Mar 2025–Present): BTMS rigs, PCM/EG/thermosyphon testing, Fluent modeling, boiling-lab support',
+  'Led a team of 5 undergraduates; reduced prototype build time 30% and cost 10× with SolidWorks, CNC, and 3D printing',
   batteryResultLabels.benchTesting,
   batteryResultLabels.fluentSimulation,
   batteryResultLabels.publishedBenchmarking,
-  'Thermal Engineer - Boiler Operations, Aryan Paper Mill: AFBC upgrade 25→32 t/h (+28%); reaction-turbine proposal (~3.5% power, 4.88→~5.05 MW)',
+  'Thermal Engineer - Boiler Operations, Aryan Paper Mill: played a key role in AFBC upgrade 25→32 t/h (+28%); projected ~3.5% power gain from impulse→reaction recommendation (4.88→~5.05 MW)',
   'Coauthor: Int. J. Heat Mass Transfer 273, 129798 (2027); Int. J. Thermofluids 34, 101630 (2026)',
-  'Research Mentor (Mar 2025–Oct 2026): mentored five-student senior-design team to first prize',
+  'Research Mentor (Mar 2025–Oct 2026): five-student senior-design team (1st prize); GPU DI-water thermosyphon; honours thermal composites',
 ];
 
 export default function ResumePage() {

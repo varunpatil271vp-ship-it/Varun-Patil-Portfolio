@@ -20,8 +20,10 @@ const roles = [
       'Helped integrate piping, a centrifugal pump, a pressure accumulator, and a flowmeter into the pool and flow boiling setup. Assisted with assembling copper and ITO-coated sapphire heaters using PTFE gaskets and RTV silicone seals.',
       'Supported SS304 and AL6061 test-section and flange fabrication using Autodesk Fusion 360, CNC machining, conventional milling, drilling, boring, tapping, and stock preparation. Helped install K-type thermocouples and pressure transducers.',
       'Troubleshot and repaired 3D printers and a nanoindenter to support prototype fabrication and materials testing.',
+      'Led a team of 5 undergraduates from design concepts through prototyping and instrumentation of benchtop thermal systems.',
+      'Designed, built, and tested flow-loop test-section prototypes using SolidWorks, CNC-machined aluminum, and 3D printing (PLA, PC), reducing build time by 30% and cost by 10× while maintaining measurement accuracy.',
     ],
-    tags: ['BTMS', 'PCM', 'Thermosyphon', 'ANSYS Fluent', 'LabVIEW', 'SolidWorks', 'Fusion 360', 'Boiling'],
+    tags: ['BTMS', 'PCM', 'Thermosyphon', 'ANSYS Fluent', 'LabVIEW', 'SolidWorks', 'Fusion 360', 'Boiling', 'CNC', '3D Printing'],
   },
   {
     title: 'Research Mentor',
@@ -31,8 +33,10 @@ const roles = [
     progression: null,
     bullets: [
       'Mentored a five-student undergraduate team that won first prize for its final senior design project.',
+      'Supported three undergraduate students developing a GPU cooling system using a deionized-water thermosyphon.',
+      'Guided an undergraduate honours thesis investigating composite materials to improve thermal conductivity and heat transfer.',
     ],
-    tags: ['Mentorship', 'Undergraduate Research'],
+    tags: ['Mentorship', 'Undergraduate Research', 'Thermal Systems'],
   },
   {
     title: 'Thermal Engineer - Boiler Operations',
@@ -41,8 +45,8 @@ const roles = [
     period: 'Jul 2023 - Jun 2024',
     progression: null,
     bullets: [
-      'Researched impulse and reaction steam turbines and recommended replacing the mill’s impulse turbine with a reaction turbine. The approved proposal projected a 3.5% increase in power output, from 4.88 MW to about 5.05 MW.',
-      'Assisted with an atmospheric fluidized bed combustion (AFBC) boiler upgrade that increased steam generation capacity by 28%, from 25 to 32 metric tons per hour. The mill used the steam for onsite power generation and paper drying.',
+      'Researched impulse and reaction steam turbines and recommended replacing the mill’s impulse turbine with a reaction turbine. The approved proposal projected a ~3.5% power gain from this recommendation, from 4.88 MW to about 5.05 MW.',
+      'Played a key role in an atmospheric fluidized bed combustion (AFBC) boiler upgrade that increased steam generation capacity by 28%, from 25 to 32 metric tons per hour. The mill used the steam for onsite power generation and paper drying.',
       'Used the distributed control system (DCS) and field instruments to monitor steam pressure, temperature, flow, and drum level. Tracked furnace draft, bed temperature, and fuel feed, and recorded readings in boiler shift logs.',
       'Monitored inlet and extraction steam pressure, temperature, and flow at the turbine-generator. Tracked turbine vibration, bearing temperature, lube oil pressure, condenser vacuum, and generator load during onsite power generation.',
       'Inspected forced-draft, induced-draft, and primary-air fans, the air preheater, and economizer. Reported abnormal conditions and assisted with root-cause analysis of boiler and steam-system faults affecting steam supply.',

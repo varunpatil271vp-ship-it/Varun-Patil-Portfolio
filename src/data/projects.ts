@@ -65,10 +65,10 @@ export const projects: Project[] = [
     title: 'Electric Scooter Topology Optimization',
     category: 'Optimization & Design',
     shortSummary:
-      'Chassis CAD in Autodesk Fusion 360 and topology optimization in Altair Inspire for electric scooter components, targeting mass reduction with maintained structural performance.',
+      'Autodesk Fusion 360 chassis CAD and Altair Inspire topology optimization of electric scooter components (fork leg, handlebars, deck), targeting mass reduction with maintained structural performance.',
     tools: ['Autodesk Fusion 360', 'Altair Inspire', 'FEA'],
     outcome:
-      'Calculated ~40% chassis mass reduction while maintaining structural performance (Fusion 360 CAD + Altair Inspire).',
+      '~40% total mass reduction while maintaining structural performance; fork leg alone ~69% weight reduction (3.6 kg → 1.1 kg). Aluminum 6061-T6.',
     image: '/images/scooter-1.png',
     gallery: [
       '/images/scooter-1.png',

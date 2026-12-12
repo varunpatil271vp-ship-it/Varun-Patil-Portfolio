@@ -10,7 +10,7 @@ export const projectDetails: Record<string, {
       'EV battery packs require tight thermal control. Conventional BTMSs often rely on pumps or fans, adding parasitic load and complexity.',
     objective:
       'Investigate thermal response of an electrically heated battery-cell surrogate with PureTemp® 37 PCM, expanded graphite, and a passive two-phase thermosyphon, and compare configurations experimentally and with transient Fluent PCM-wrap studies.',
-    role: 'M.S. thesis author under Dr. Paul O. Ayegba; research assistant for design, fabrication, instrumentation, testing, and Fluent/MATLAB analysis.',
+    role: 'M.S. thesis author under Dr. Paul O. Ayegba; research assistant for design, fabrication, instrumentation, testing, and Fluent/MATLAB analysis. Led a team of 5 undergraduates on benchtop thermal prototypes, cutting build time ~30% and cost ~10× with SolidWorks, CNC aluminum, and 3D printing.',
     process:
       'Designed two cooling rigs in SolidWorks; fabricated acrylic/aluminum enclosures, copper thermosyphon loops, and 3D-printed coil supports; prepared 5 wt.% EG/PCM; tested five configurations at ~20.5 W. Instrumented with eight K-type thermocouples and a loop-pressure transducer (LabVIEW, MCC USB-TC, NI DAQ ~3 Hz). Developed four transient 3D Fluent models for PCM properties/thickness; benchmarked two cases against published 720 s results.',
     learnings:
@@ -18,14 +18,14 @@ export const projectDetails: Record<string, {
   },
   'scooter-topology': {
     problem:
-      'Electric scooter chassis mass can be reduced with topology optimization while preserving structural performance.',
+      'Electric scooter components can be over-designed; topology optimization can reduce mass while preserving strength and manufacturability.',
     objective:
-      'Use Autodesk Fusion 360 for chassis CAD and Altair Inspire for topology optimization to reduce mass while maintaining structural performance.',
-    role: 'Team member contributing CAD and topology optimization runs.',
+      'Optimize three components (fork leg, handlebars, deck) using Autodesk Fusion 360 CAD and Altair Inspire to reduce total mass while maintaining design constraints.',
+    role: 'Team member (with David Rodriguez and Patel Heer); responsible for one of the three parts; contributed to design space setup, load definition, and optimization runs.',
     process:
-      'Chassis modeling in Fusion 360; Altair Inspire topology optimization of scooter components; comparison against original design mass and structural constraints.',
+      'Assembly selection (EV Iscooter); part assignment (Handle Bar, Deck, Fork Leg); Fusion 360 CAD; Altair Inspire optimization with defined loads (e.g., 200 lb rider assumption) and supports; material Aluminum 6061-T6; cleanup and export of optimized geometry.',
     learnings:
-      'Calculated ~40% mass reduction while maintaining structural performance per the optimization study.',
+      '~40% total mass reduction; fork leg alone ~69% weight reduction (3.6 kg → 1.1 kg). Trade-offs between optimization time, software stability, and design cleanup for manufacturing.',
   },
   'ml-flow-boiling': {
     problem:

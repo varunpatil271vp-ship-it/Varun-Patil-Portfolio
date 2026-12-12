@@ -70,6 +70,7 @@ Use this file to stay aligned across chats and sessions. Append a new entry when
 - Three battery labels centralized in `site.ts` and used on Home, About, Résumé, EV BTMS project.
 - Publications marked coauthor; collaborative thesis contribution note updated; see `CONTENT_FLAGS.md` for confirmation items.
 - **Not pushed to main** (feature branch for review).
+- Flag follow-up: AFBC “played a key role”; turbine as projected gain from recommendation; restored led-5 / 30% / 10× on RA card; restored scooter fork-leg 69%; mentor GPU/honours bullets restored.
 
 ### Resume sync (2026-11)
 
