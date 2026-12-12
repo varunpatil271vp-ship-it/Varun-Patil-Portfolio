@@ -5,36 +5,7 @@ import { PageTransition } from '@/components/PageTransition';
 
 const categories = [
   {
-    title: 'Testing and Instrumentation',
-    items: [
-      'LabVIEW',
-      'NI / MCC DAQ',
-      'Thermocouples',
-      'Pressure Transducers',
-      'Measurement & Logging',
-    ],
-  },
-  {
-    title: 'Data Analysis',
-    items: [
-      'MATLAB',
-      'Data Processing & Visualization',
-      'Transient Temperature Analysis',
-      'Thermal-Performance Comparison',
-    ],
-  },
-  {
-    title: 'Test Hardware and Fabrication',
-    items: [
-      'SolidWorks',
-      'Test-Rig Design & Assembly',
-      'CNC Machining',
-      'Conventional Milling',
-      '3D Printing',
-    ],
-  },
-  {
-    title: 'Thermal Systems',
+    title: 'Thermal Engineering',
     items: [
       'Battery Thermal Management (BTMS)',
       'Phase Change Materials (PCM)',
@@ -44,11 +15,42 @@ const categories = [
     ],
   },
   {
-    title: 'Simulation and Analysis',
+    title: 'Thermal Simulation',
     items: [
-      'ANSYS Fluent (Transient Thermal / Phase-Change)',
+      'ANSYS Fluent (Transient Thermal / Phase-Change CFD)',
       'ANSYS DesignModeler',
       'ANSYS Meshing',
+    ],
+  },
+  {
+    title: 'Data Analysis',
+    items: [
+      'MATLAB',
+      'Minitab',
+      'Design of Experiments (DOE)',
+      'ANOVA',
+      'Regression',
+      'Data Processing & Visualization',
+    ],
+  },
+  {
+    title: 'CAD and Fabrication',
+    items: [
+      'SolidWorks',
+      'Autodesk Fusion 360',
+      'CNC Machining',
+      'Conventional Milling',
+      '3D Printing',
+      'Test-Rig Fabrication',
+    ],
+  },
+  {
+    title: 'Thermal Testing and Instrumentation',
+    items: [
+      'LabVIEW',
+      'NI / MCC DAQ',
+      'K-Type Thermocouples',
+      'Pressure Transducers',
     ],
   },
 ];
@@ -70,7 +72,7 @@ export default function SkillsPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          Instrumentation, thermal systems, fabrication, data analysis, and simulation.
+          Thermal engineering, simulation, instrumentation, CAD/fabrication, and data analysis.
         </motion.p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2">

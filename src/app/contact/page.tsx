@@ -4,8 +4,9 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { PageTransition } from '@/components/PageTransition';
 import { Mail, MapPin, Linkedin, Phone } from 'lucide-react';
+import { siteContact } from '@/data/site';
 
-const RECIPIENT_EMAIL = 'varunnpatil3333@gmail.com';
+const RECIPIENT_EMAIL = siteContact.email;
 
 export default function ContactPage() {
   const [firstName, setFirstName] = useState('');
@@ -72,14 +73,14 @@ export default function ContactPage() {
               <span className="underline">{RECIPIENT_EMAIL}</span>
             </a>
             <a
-              href="tel:+15625836346"
+              href={`tel:${siteContact.phoneTel}`}
               className="flex items-center gap-4 text-slate-300 transition hover:text-accent-cyan"
             >
               <Phone className="h-6 w-6 shrink-0 text-accent-cyan" />
-              <span>(562) 583-6346</span>
+              <span>{siteContact.phoneDisplay}</span>
             </a>
             <a
-              href="https://www.linkedin.com/in/varun-patil-b4530a327"
+              href={siteContact.linkedIn}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 text-slate-300 transition hover:text-accent-cyan"
@@ -89,7 +90,7 @@ export default function ContactPage() {
             </a>
             <div className="flex items-center gap-4 text-slate-400">
               <MapPin className="h-6 w-6 shrink-0 text-accent-cyan" />
-              <span>Long Beach, CA</span>
+              <span>{siteContact.location}</span>
             </div>
           </motion.div>
 
@@ -172,7 +173,7 @@ export default function ContactPage() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
         >
-          Open to research collaborations, industry internships, and full-time roles in design, manufacturing, and thermal systems.
+          Open to research collaborations, industry internships, and full-time roles in thermal engineering, design, and manufacturing.
         </motion.p>
       </div>
     </PageTransition>

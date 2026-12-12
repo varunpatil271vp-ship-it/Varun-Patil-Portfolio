@@ -1,6 +1,6 @@
 # Varun Narendra Patil - Mechanical Engineering Portfolio
 
-A multi-page, premium portfolio site for an M.S. Mechanical Engineering (Design & Manufacturing) student. Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
+A multi-page portfolio site for an M.S. Mechanical Engineering (Thermal, Design and Manufacturing) student. Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
 
 ## Run locally
 

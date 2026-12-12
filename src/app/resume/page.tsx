@@ -4,14 +4,16 @@ import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { PageTransition } from '@/components/PageTransition';
 import { Download } from 'lucide-react';
+import { batteryResultLabels, siteContact } from '@/data/site';
 
 const highlights = [
-  'Graduate Research Assistant, CSULB: battery-cooling rigs, PCM/EG/thermosyphon testing at ~20.5 W, LabVIEW/DAQ instrumentation',
-  'Led a team of 5 undergraduates; reduced prototype build time 30% and cost 10× with SolidWorks, CNC, and 3D printing',
-  'Co-author on two peer-reviewed papers (IJFT 2026; International Journal of Heat and Mass Transfer 2027) on flow-boiling HTC',
-  'M.S. thesis: EV battery thermal management using PCM and a passive two-phase thermosyphon (Aug 2025 - Oct 2026)',
-  'Research mentor: undergraduate senior-design team (1st prize), GPU cooling thermosyphon, honours thesis on thermal composites',
-  'Skills: LabVIEW, NI/MCC DAQ, MATLAB, SolidWorks, CNC, ANSYS Fluent, BTMS/PCM/thermosyphons, pool and flow boiling',
+  'Research Assistant, CSULB (Mar 2025–Present): BTMS rigs, PCM/EG/thermosyphon testing, Fluent modeling, boiling-lab support',
+  batteryResultLabels.benchTesting,
+  batteryResultLabels.fluentSimulation,
+  batteryResultLabels.publishedBenchmarking,
+  'Thermal Engineer - Boiler Operations, Aryan Paper Mill: AFBC upgrade 25→32 t/h (+28%); reaction-turbine proposal (~3.5% power, 4.88→~5.05 MW)',
+  'Coauthor: Int. J. Heat Mass Transfer 273, 129798 (2027); Int. J. Thermofluids 34, 101630 (2026)',
+  'Research Mentor (Mar 2025–Oct 2026): mentored five-student senior-design team to first prize',
 ];
 
 export default function ResumePage() {
@@ -31,7 +33,7 @@ export default function ResumePage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          Summary and download.
+          Summary and download · {siteContact.email}
         </motion.p>
 
         <motion.div
@@ -71,7 +73,12 @@ export default function ResumePage() {
           transition={{ delay: 0.35 }}
         >
           <p className="text-sm text-slate-500">
-            For the full resume with education, experience, projects, and technical skills, use the download button above, or request a copy via the <Link href="/contact" className="text-accent-cyan hover:underline">Contact</Link> page.
+            For the full résumé with education, experience, projects, and technical skills, use the
+            download button above, or request a copy via the{' '}
+            <Link href="/contact" className="text-accent-cyan hover:underline">
+              Contact
+            </Link>{' '}
+            page.
           </p>
         </motion.div>
       </div>

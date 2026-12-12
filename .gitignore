@@ -1,6 +1,9 @@
 # Original uploads (long paths; images are in public/images/)
 assets/
 
+# Local tooling (portable Node)
+.tools/
+
 # Dependencies
 node_modules
 .pnp

@@ -41,7 +41,7 @@ export default function ResearchPage() {
           >
             <div className="flex flex-wrap items-center gap-2 text-accent-cyan">
               <FlaskConical className="h-5 w-5" />
-              <span className="text-sm font-semibold uppercase tracking-wider">M.S. Thesis (Completed)</span>
+              <span className="text-sm font-semibold uppercase tracking-wider">M.S. Thesis Project</span>
               <span className="rounded-full bg-accent-cyan/10 px-2 py-0.5 text-xs font-medium text-accent-cyan">
                 {ownThesis.year}
               </span>
@@ -94,7 +94,7 @@ export default function ResearchPage() {
             >
               <div className="flex flex-wrap items-center gap-2 text-accent-amber">
                 <FileText className="h-5 w-5" />
-                <span className="text-sm font-semibold uppercase tracking-wider">Published</span>
+                <span className="text-sm font-semibold uppercase tracking-wider">Published · Coauthor</span>
                 <span className="rounded-full bg-accent-amber/10 px-2 py-0.5 text-xs font-medium text-accent-amber">
                   {pub.year}
                 </span>

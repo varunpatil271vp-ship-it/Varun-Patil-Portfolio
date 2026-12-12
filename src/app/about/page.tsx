@@ -3,27 +3,28 @@
 import { motion } from 'framer-motion';
 import { PageTransition } from '@/components/PageTransition';
 import { Cpu, Factory, FlaskConical, LineChart } from 'lucide-react';
+import { batteryResultLabels, siteContact } from '@/data/site';
 
 const pillars = [
   {
     icon: Cpu,
     title: 'Design & Simulation',
-    text: 'CAD-driven design, topology optimization, and multiphysics simulation to bridge concept and validation.',
+    text: 'CAD-driven design and transient thermal/phase-change CFD to bridge concept and validation.',
   },
   {
     icon: Factory,
     title: 'Manufacturing & Prototyping',
-    text: 'From CNC-machined aluminum and 3D-printed test sections to documentation and build procedures.',
+    text: 'From CNC-machined test sections and 3D-printed supports to documented build procedures.',
   },
   {
     icon: FlaskConical,
     title: 'Experimental Validation',
-    text: 'Instrumentation, calibration, uncertainty tracking, and repeatable tests under transient and battery-like conditions.',
+    text: 'Instrumentation, DAQ logging, calibration, and repeatable tests on battery surrogates and boiling setups.',
   },
   {
     icon: LineChart,
     title: 'Optimization & Data',
-    text: 'Thermal-fluid optimization, ML-informed heat transfer, and data-driven design decisions.',
+    text: 'Thermal-fluid optimization, DOE/ANOVA, and data-driven design decisions.',
   },
 ];
 
@@ -45,8 +46,22 @@ export default function AboutPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
         >
-          I am a Master&apos;s student in Mechanical Engineering at California State University, Long Beach, specializing in Thermal, Design and Manufacturing. My work focuses on battery thermal management, phase-change and thermosyphon systems, boiling experiments, and translating thermal designs into instrumented prototypes and validated tests.
+          I am pursuing an M.S. in Mechanical Engineering at California State University, Long Beach
+          ({siteContact.educationMs}), specializing in {siteContact.specialization}. My work focuses
+          on battery thermal management, phase-change and thermosyphon systems, boiling experiments,
+          and translating thermal designs into instrumented prototypes and validated tests.
         </motion.p>
+
+        <motion.div
+          className="mt-8 space-y-2 rounded-xl border border-accent-cyan/20 bg-slate-900/40 p-5 text-sm text-slate-400"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.25 }}
+        >
+          <p>{batteryResultLabels.benchTesting}</p>
+          <p>{batteryResultLabels.fluentSimulation}</p>
+          <p>{batteryResultLabels.publishedBenchmarking}</p>
+        </motion.div>
 
         <motion.div
           className="mt-12 grid gap-6 sm:grid-cols-2"
@@ -54,7 +69,7 @@ export default function AboutPage() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
         >
-          {pillars.map((item, i) => (
+          {pillars.map((item) => (
             <div
               key={item.title}
               className="rounded-xl border border-white/10 bg-slate-900/50 p-6 card-hover"
@@ -74,13 +89,17 @@ export default function AboutPage() {
         >
           <h2 className="text-lg font-semibold text-white">Education</h2>
           <p className="mt-2 text-slate-400">
-            <strong className="text-white">M.S. Mechanical Engineering</strong> (Thermal, Design and Manufacturing), California State University, Long Beach · Aug 2024 - Dec 2026 (Expected)
+            <strong className="text-white">M.S. Mechanical Engineering</strong> (
+            {siteContact.specialization}), California State University, Long Beach ·{' '}
+            {siteContact.educationMs}
           </p>
           <p className="mt-2 text-sm text-slate-500">
-            Thesis project: EV battery thermal management using PCM and a thermosyphon (Aug 2025 - Oct 2026); Chair: Dr. Paul O. Ayegba.
+            Master&apos;s thesis project: EV battery thermal management using PCM and a thermosyphon
+            (Aug 2025 - Oct 2026); Chair: Dr. Paul O. Ayegba.
           </p>
           <p className="mt-2 text-slate-400">
-            <strong className="text-white">B.E. Mechanical Engineering</strong>, Dr. A.P.J. Abdul Kalam University, Indore, India · June 2019 - June 2023
+            <strong className="text-white">B.E. Mechanical Engineering</strong>, Dr. A.P.J. Abdul
+            Kalam University, Indore, India · {siteContact.educationBe}
           </p>
         </motion.div>
       </div>

@@ -6,58 +6,49 @@ import { Calendar, MapPin } from 'lucide-react';
 
 const roles = [
   {
-    title: 'Graduate Research Assistant',
+    title: 'Research Assistant',
     org: 'California State University, Long Beach',
     location: 'Long Beach, CA',
-    period: 'Jul 2025 - Present',
+    period: 'Mar 2025 - Present',
+    progression:
+      'Progression: Volunteer Research Assistant (Mar–Jul 2025) → Graduate Research Assistant (Jul 2025–Present).',
     bullets: [
-      'Designed two battery-cooling rigs in SolidWorks; built acrylic/aluminium enclosures, copper loops, and 3D-printed coil supports.',
-      'Installed eight K-type thermocouples on surrogate walls and copper piping plus a loop-pressure transducer; used LabVIEW with MCC USB-TC and NI DAQ to log temperatures at approximately 3 Hz and monitor absolute loop pressure during testing.',
-      'Tested five thermal configurations at about 20.5 W using PCM, 5 wt.% expanded graphite, and thermosyphon combinations.',
-      'Joined two independent copper loops into a shared circuit to simplify fluid charging within the compact experimental enclosure.',
-      'Benchmarked two ANSYS Fluent cases within 0.90 K of published 720 s results; used MATLAB to analyse PCM liquid fractions.',
-      'Led a team of 5 undergraduates from design concepts through prototyping and instrumentation of benchtop thermal systems.',
-      'Designed, built, and tested flow-loop test-section prototypes using SolidWorks, CNC-machined aluminum, and 3D printing (PLA, PC), reducing build time by 30% and cost by 10× while maintaining measurement accuracy.',
+      'Developed four transient 3D ANSYS Fluent models to assess phase-change material (PCM) properties and layer thickness. Predicted a 9.7 °C lower peak battery-core temperature at 720 s with a 1.4 mm PCM/graphite wrap versus the battery-only case.',
+      'Benchmarked two Fluent cases within 0.90 K of published results at 720 s and analyzed PCM liquid fraction in MATLAB.',
+      'Designed two battery-cooling rigs in SolidWorks and fabricated acrylic/aluminum enclosures, copper thermosyphon loops, and 3D-printed coil supports. Prepared a 5 wt.% expanded-graphite/PCM composite and tested five configurations with and without PCM at approximately 20.5 W using an electrically heated battery-cell surrogate.',
+      'Installed eight K-type thermocouples on surrogate walls and copper pipes and added a loop-pressure transducer. Used LabVIEW, MCC USB-TC, and NI DAQ to log temperature at approximately 3 Hz and monitor absolute loop pressure.',
+      'Helped integrate piping, a centrifugal pump, a pressure accumulator, and a flowmeter into the pool and flow boiling setup. Assisted with assembling copper and ITO-coated sapphire heaters using PTFE gaskets and RTV silicone seals.',
+      'Supported SS304 and AL6061 test-section and flange fabrication using Autodesk Fusion 360, CNC machining, conventional milling, drilling, boring, tapping, and stock preparation. Helped install K-type thermocouples and pressure transducers.',
+      'Troubleshot and repaired 3D printers and a nanoindenter to support prototype fabrication and materials testing.',
     ],
-    tags: ['BTMS', 'PCM', 'Thermosyphon', 'SolidWorks', 'LabVIEW', 'ANSYS Fluent', 'MATLAB', 'CNC', '3D Printing'],
+    tags: ['BTMS', 'PCM', 'Thermosyphon', 'ANSYS Fluent', 'LabVIEW', 'SolidWorks', 'Fusion 360', 'Boiling'],
   },
   {
     title: 'Research Mentor',
     org: 'California State University, Long Beach',
     location: 'Long Beach, CA',
-    period: 'Jul 2025 - Aug 2025',
+    period: 'Mar 2025 - Oct 2026',
+    progression: null,
     bullets: [
       'Mentored a five-student undergraduate team that won first prize for its final senior design project.',
-      'Supported three undergraduate students developing a GPU cooling system using a deionized-water thermosyphon.',
-      'Guided an undergraduate honours thesis investigating composite materials to improve thermal conductivity and heat transfer.',
     ],
-    tags: ['Mentorship', 'Thermal Systems', 'Undergraduate Research'],
-  },
-  {
-    title: 'Volunteer Research Assistant',
-    org: 'California State University, Long Beach',
-    location: 'Long Beach, CA',
-    period: 'Mar 2025 - Jul 2025',
-    bullets: [
-      'Helped assemble piping, a centrifugal pump, pressure accumulator, and flowmeter for pool- and flow-boiling experiments.',
-      'Integrated K-type thermocouples and pressure transducers for temperature and pressure measurements during testing.',
-      'Configured assembly of copper and ITO-coated sapphire heaters with PTFE gaskets and RTV silicone seals for boiling experiments.',
-      'Contributed fabricating SS304 test sections and flanges using CNC milling, drilling, boring, tapping, and stock preparation.',
-      'Troubleshot and repaired 3D printers and a nanoindenter to support prototype fabrication and laboratory materials testing.',
-    ],
-    tags: ['Pool/Flow Boiling', 'CNC', 'Instrumentation', 'Lab Setup'],
+    tags: ['Mentorship', 'Undergraduate Research'],
   },
   {
     title: 'Thermal Engineer - Boiler Operations',
     org: 'Aryan Paper Mill Pvt. Ltd.',
     location: 'Gujarat, India',
     period: 'Jul 2023 - Jun 2024',
+    progression: null,
     bullets: [
-      'Monitored boiler operations supplying steam to a turbine-generator for electricity generation in recycled-paper manufacturing.',
-      'Assisted root-cause analysis of boiler and steam-system faults affecting steam availability for plant power generation.',
-      'Conducted preventive maintenance of boiler and steam-supply systems to maintain readiness for turbine-generator operation.',
+      'Researched impulse and reaction steam turbines and recommended replacing the mill’s impulse turbine with a reaction turbine. The approved proposal projected a 3.5% increase in power output, from 4.88 MW to about 5.05 MW.',
+      'Assisted with an atmospheric fluidized bed combustion (AFBC) boiler upgrade that increased steam generation capacity by 28%, from 25 to 32 metric tons per hour. The mill used the steam for onsite power generation and paper drying.',
+      'Used the distributed control system (DCS) and field instruments to monitor steam pressure, temperature, flow, and drum level. Tracked furnace draft, bed temperature, and fuel feed, and recorded readings in boiler shift logs.',
+      'Monitored inlet and extraction steam pressure, temperature, and flow at the turbine-generator. Tracked turbine vibration, bearing temperature, lube oil pressure, condenser vacuum, and generator load during onsite power generation.',
+      'Inspected forced-draft, induced-draft, and primary-air fans, the air preheater, and economizer. Reported abnormal conditions and assisted with root-cause analysis of boiler and steam-system faults affecting steam supply.',
+      'Supported preventive maintenance on boiler and steam-system equipment and assisted senior engineers with boiler and turbine start-up, generator synchronization, and shutdown. Maintained turbine operating and generation reports.',
     ],
-    tags: ['Boiler Operations', 'Steam Systems', 'Preventive Maintenance'],
+    tags: ['AFBC Boiler', 'Steam Turbine', 'DCS', 'Power Generation', 'Preventive Maintenance'],
   },
 ];
 
@@ -78,7 +69,7 @@ export default function ExperiencePage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          Graduate research, mentoring, volunteer research, and thermal utilities in manufacturing.
+          Research, mentoring, and thermal engineering in boiler and turbine operations.
         </motion.p>
 
         <div className="mt-12 space-y-10">
@@ -94,6 +85,9 @@ export default function ExperiencePage() {
                 <div>
                   <h2 className="text-xl font-semibold text-white">{role.title}</h2>
                   <p className="text-accent-cyan">{role.org}</p>
+                  {role.progression && (
+                    <p className="mt-1 text-sm text-slate-500">{role.progression}</p>
+                  )}
                 </div>
                 <div className="flex items-center gap-3 text-sm text-slate-500">
                   <span className="flex items-center gap-1">

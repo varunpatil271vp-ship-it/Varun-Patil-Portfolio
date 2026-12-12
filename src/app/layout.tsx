@@ -10,10 +10,11 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-gei
 export const metadata: Metadata = {
   title: 'Varun Narendra Patil | Mechanical Engineering Portfolio',
   description:
-    'M.S. Mechanical Engineering (Thermal, Design and Manufacturing). Battery thermal management, PCM/thermosyphons, boiling experiments, prototyping, and experimental validation.',
+    'M.S. Mechanical Engineering (Thermal, Design and Manufacturing, Expected Dec 2026). Battery thermal management, PCM/thermosyphons, boiling experiments, boiler/turbine operations, and experimental validation.',
   openGraph: {
     title: 'Varun Narendra Patil | Mechanical Engineering Portfolio',
-    description: 'Thermal, Design and Manufacturing · BTMS · PCM · Thermosyphons · Experimental Validation',
+    description:
+      'Thermal, Design and Manufacturing · BTMS · PCM · Thermosyphons · Boiler Operations · Experimental Validation',
   },
 };
 

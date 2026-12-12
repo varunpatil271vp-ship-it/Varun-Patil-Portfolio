@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Briefcase, FlaskConical, FileText, Mail, Wrench } from 'lucide-react';
 import { HeroVisual } from '@/components/HeroVisual';
 import { useState } from 'react';
+import { batteryResultLabels, siteContact } from '@/data/site';
 
 const ctaLinks = [
   { href: '/experience', label: 'Experience', icon: Briefcase },
@@ -50,13 +51,19 @@ export default function HomePage() {
               )}
             </div>
             <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Varun Narendra Patil
+              {siteContact.name}
             </h1>
-            <p className="mt-2 text-lg text-accent-cyan">M.S. Mechanical Engineering</p>
-            <p className="mt-1 text-sm text-slate-400">Thermal, Design and Manufacturing</p>
+            <p className="mt-2 text-lg text-accent-cyan">{siteContact.degreeLine}</p>
+            <p className="mt-1 text-sm text-slate-400">{siteContact.specialization}</p>
             <p className="mt-4 max-w-md text-slate-400">
-              Phase change · Thermal-fluid management · Optimization · Boiling/Bubble Dynamics · Piping · Designing · Prototyping · Experimental validation
+              Battery thermal management · PCM and thermosyphons · Boiling experiments · Boiler and
+              turbine operations · Prototyping and experimental validation
             </p>
+            <ul className="mt-4 max-w-md space-y-2 text-left text-xs text-slate-500">
+              <li>{batteryResultLabels.benchTesting}</li>
+              <li>{batteryResultLabels.fluentSimulation}</li>
+              <li>{batteryResultLabels.publishedBenchmarking}</li>
+            </ul>
           </motion.div>
 
           {/* Right: CTAs */}

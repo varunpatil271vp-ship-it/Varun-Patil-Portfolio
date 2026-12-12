@@ -62,6 +62,15 @@ Use this file to stay aligned across chats and sessions. Append a new entry when
 
 - **`ev-btms-01` … `ev-btms-06`:** Passive EV BTMS project card and detail gallery — prototype loop, bench setups, wall-temperature plot, PureTemp 37X PCM, and TMC-7000 refrigerant (replaces `ev-btms-thermosyphon.png` placeholder).
 
+### Sitewide content sync (2026-12) — branch `content/sitewide-sync-2026-12`
+
+- Email → `varunpatil271.vp@gmail.com` (Contact, Footer, mailto via `src/data/site.ts`).
+- Résumé PDF + ASME thesis PDF replaced under `public/resume` and `public/thesis`.
+- Experience: single **Research Assistant** card (Mar 2025–Present) with volunteer→graduate progression; mentor Mar 2025–Oct 2026; Aryan boiler/turbine bullets from final résumé.
+- Three battery labels centralized in `site.ts` and used on Home, About, Résumé, EV BTMS project.
+- Publications marked coauthor; collaborative thesis contribution note updated; see `CONTENT_FLAGS.md` for confirmation items.
+- **Not pushed to main** (feature branch for review).
+
 ### Resume sync (2026-11)
 
 - Replaced `public/resume/VarunNarendraPatil_Resume.pdf` with latest upload.
